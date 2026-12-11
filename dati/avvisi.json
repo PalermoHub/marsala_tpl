@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-11T05:49:44.511Z",
+ "updated": "2026-12-11T23:21:50.702Z",
  "items": [
+  {
+   "title": "Domenica modifiche alla viabilità",
+   "link": "https://www.comune.marsala.tp.it/it/news/domenica-modifiche-alla-viabilita",
+   "date": "2026-12-11T12:51:41Z",
+   "summary": "Con due distinti provvedimenti, la Polizia Municipale - per domenica prossima, 13 dicembre - ha disposto modifiche alla sosta e alla viabilità veicola...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/piazze-marsala.jpg",
+   "transport": false
+  },
+  {
+   "title": "Via Roma pedonale fino al 20 dicembre",
+   "link": "https://www.comune.marsala.tp.it/it/news/via-roma-pedonale-fino-al-20-dicembre",
+   "date": "2026-12-11T12:46:33Z",
+   "summary": "Le modifiche alla viabilità disposte dalla Polizia Municipale di Marsala Da domani e fino al prossimo 20 dicemb...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/via-roma-jpg-foto.jpg",
+   "transport": false
+  },
   {
    "title": "Rinnovo e vidimazione Licenze TAXI e NCC",
    "link": "https://www.comune.marsala.tp.it/it/news/rinnovo-e-vidimazione-licenze-taxi-e-ncc",
@@ -303,14 +319,6 @@
    "date": "2026-11-12T07:10:54Z",
    "summary": "“Giornata internazionale per l'eliminazione della violenza contro le donne”. Il Comune di Marsala promuove il concorso creativo “Il ...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/donne.jpg",
-   "transport": false
-  },
-  {
-   "title": "MAB Unesco: si illustra la candidatura",
-   "link": "https://www.comune.marsala.tp.it/it/news/mab-unesco-si-illustra-la-candidatura",
-   "date": "2026-11-10T15:20:48Z",
-   "summary": "Sarà illustrata a Marsala il prossimo 4 dicembre - nel Complesso San Pietro (ore 18) - la candidatura al MAB Un...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/laguna-stagnone-natura-paesaggio-6.jpg",
    "transport": false
   }
  ]
