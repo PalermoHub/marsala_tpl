@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-08T04:20:29.210Z",
+ "updated": "2026-12-11T05:49:44.511Z",
  "items": [
+  {
+   "title": "Rinnovo e vidimazione Licenze TAXI e NCC",
+   "link": "https://www.comune.marsala.tp.it/it/news/rinnovo-e-vidimazione-licenze-taxi-e-ncc",
+   "date": "2026-12-10T14:38:42Z",
+   "summary": "",
+   "img": "",
+   "transport": false
+  },
+  {
+   "title": "Al Carmine la mostra \"Andrea Di Marco. A solo\"",
+   "link": "https://www.comune.marsala.tp.it/it/news/al-carmine-la-mostra-andrea-di-marco-a-solo",
+   "date": "2026-12-10T13:58:41Z",
+   "summary": "Nell'ambito di Gibellina – Capitale Italiana dell'Arte Contemporanea 2026 – Portami il futuro, domani - venerdì 11 dicembre - alle ore 18....",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/convento-del-carmine.jpg",
+   "transport": false
+  },
+  {
+   "title": "Marsala d’Autunno 2026",
+   "link": "https://www.comune.marsala.tp.it/it/news/marsala-dautunno-2026",
+   "date": "2026-12-10T12:46:27Z",
+   "summary": "Marsala d'Autunno 2026. Ristoratori e operatori del settore enogastronomico incontrano le Aziende del territorio al Museo del Vino Ristoratori, buyer ...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/marsala-antica-enoteca-palazzo-fici-2.jpg",
+   "transport": false
+  },
+  {
+   "title": "Nonna Agata Parrinello centenaria",
+   "link": "https://www.comune.marsala.tp.it/it/news/nonna-agata-parrinello-centenaria",
+   "date": "2026-12-09T18:06:02Z",
+   "summary": "a Marsala. Gli Auguri dell'Amministrazione Patti Agata Parrinello è la nuova nonnina centenaria a Marsala. Agli augu...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/100-anni.jpeg",
+   "transport": false
+  },
   {
    "title": "Nuovo centenario a Marsala. E' nonno Vito Alagna",
    "link": "https://www.comune.marsala.tp.it/it/news/nuovo-centenario-a-marsala-e-nonno-vito-alagna",
