@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T23:21:50.702Z",
+ "updated": "2026-12-12T14:44:00.918Z",
  "items": [
+  {
+   "title": "La Polizia Municipale sequestra una discarica abusiva",
+   "link": "https://www.comune.marsala.tp.it/it/news/la-polizia-municipale-sequestra-una-discarica-abusiva",
+   "date": "2026-12-12T08:24:20Z",
+   "summary": "Tutela ambientale. La Polizia Municipale di Marsala sequestra una discarica abusiva di 2.000 mq. Denunciate tre persone Un'attenta attività d'indagine...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/veduta-parco-archeologico-capo-boeo-museo-anselmi.jpg",
+   "transport": false
+  },
   {
    "title": "Domenica modifiche alla viabilità",
    "link": "https://www.comune.marsala.tp.it/it/news/domenica-modifiche-alla-viabilita",
@@ -311,14 +319,6 @@
    "date": "2026-11-12T08:19:39Z",
    "summary": "",
    "img": "",
-   "transport": false
-  },
-  {
-   "title": "Concorso “Il Rispetto che Cambia la Vita”",
-   "link": "https://www.comune.marsala.tp.it/it/news/concorso-il-rispetto-che-cambia-la-vita",
-   "date": "2026-11-12T07:10:54Z",
-   "summary": "“Giornata internazionale per l'eliminazione della violenza contro le donne”. Il Comune di Marsala promuove il concorso creativo “Il ...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/donne.jpg",
    "transport": false
   }
  ]
