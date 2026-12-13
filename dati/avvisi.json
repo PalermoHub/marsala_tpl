@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-12T14:44:00.918Z",
+ "updated": "2026-12-13T05:56:24.586Z",
  "items": [
+  {
+   "title": "Tre melograni nel ricordo di Ninfa, Virginia e Antonella",
+   "link": "https://www.comune.marsala.tp.it/it/news/tre-melograni-nel-ricordo-di-ninfa-virginia-e-antonella",
+   "date": "2026-12-12T17:22:53Z",
+   "summary": "Tre melograni cresceranno alla “Pestalozzi” in ricordo di Ninfa, Virginia e Antonella Tre melograni sono stati piantumati nel plesso &ldqu...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/melograni-nel-ricordo-delle-sorelline-marsala-1.jpeg",
+   "transport": false
+  },
   {
    "title": "La Polizia Municipale sequestra una discarica abusiva",
    "link": "https://www.comune.marsala.tp.it/it/news/la-polizia-municipale-sequestra-una-discarica-abusiva",
@@ -312,14 +320,6 @@
    "summary": "Il Comune di Marsala avvia l'utile servizio digitale per cittadini e visitatori A Marsala, gli autobus urbani si seguon...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/autostazione-bus-marsala.jpg",
    "transport": true
-  },
-  {
-   "title": "Concorso creativo \"Il rispetto che cambia la vita\"",
-   "link": "https://www.comune.marsala.tp.it/it/news/concorso-creativo-il-rispetto-che-cambia-la-vita",
-   "date": "2026-11-12T08:19:39Z",
-   "summary": "",
-   "img": "",
-   "transport": false
   }
  ]
 }
