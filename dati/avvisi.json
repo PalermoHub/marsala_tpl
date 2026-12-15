@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-13T05:56:24.586Z",
+ "updated": "2026-12-15T11:59:21.993Z",
  "items": [
+  {
+   "title": "Pratiche, sportelli e orari del Comune in una pagina",
+   "link": "https://www.comune.marsala.tp.it/it/news/pratiche-sportelli-e-orari-del-comune-in-una-pagina",
+   "date": "2026-12-14T20:14:00Z",
+   "summary": "Dove si fa? Pratiche, sportelli e orari del Comune di Marsala in una sola pagina. Per 68 pratiche il sito della Città di Marsala indica tutte le infor...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/atrio-comune.jpg",
+   "transport": false
+  },
   {
    "title": "Tre melograni nel ricordo di Ninfa, Virginia e Antonella",
    "link": "https://www.comune.marsala.tp.it/it/news/tre-melograni-nel-ricordo-di-ninfa-virginia-e-antonella",
@@ -312,14 +320,6 @@
    "summary": "Il giovane americano ha donato alla sindaca Patti il volume in cui ha raccolto le sue radici siciliane “Un la...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/alfieri-patti.jpeg",
    "transport": false
-  },
-  {
-   "title": "Autobus urbani in tempo reale",
-   "link": "https://www.comune.marsala.tp.it/it/news/autobus-urbani-in-tempo-reale",
-   "date": "2026-11-12T11:03:34Z",
-   "summary": "Il Comune di Marsala avvia l'utile servizio digitale per cittadini e visitatori A Marsala, gli autobus urbani si seguon...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/autostazione-bus-marsala.jpg",
-   "transport": true
   }
  ]
 }
