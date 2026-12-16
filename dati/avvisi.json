@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-15T11:59:21.993Z",
+ "updated": "2026-12-16T05:54:30.602Z",
  "items": [
+  {
+   "title": "Bando pubblico per 45 “giovani neet”",
+   "link": "https://www.comune.marsala.tp.it/it/news/bando-pubblico-per-45-giovani-neet",
+   "date": "2026-12-15T12:29:51Z",
+   "summary": "da inserire in servizi di accompagnamento e formazione On The Job. Domande di partecipazione entro il...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/monumento-ai-mille-1.jpg",
+   "transport": false
+  },
   {
    "title": "Pratiche, sportelli e orari del Comune in una pagina",
    "link": "https://www.comune.marsala.tp.it/it/news/pratiche-sportelli-e-orari-del-comune-in-una-pagina",
@@ -311,14 +319,6 @@
    "date": "2026-11-17T12:34:11Z",
    "summary": "",
    "img": "",
-   "transport": false
-  },
-  {
-   "title": "A Palazzo Municipale Matt Alfieri",
-   "link": "https://www.comune.marsala.tp.it/it/news/a-palazzo-municipale-matt-alfieri",
-   "date": "2026-11-12T14:33:31Z",
-   "summary": "Il giovane americano ha donato alla sindaca Patti il volume in cui ha raccolto le sue radici siciliane “Un la...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/alfieri-patti.jpeg",
    "transport": false
   }
  ]
