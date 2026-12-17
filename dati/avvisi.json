@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T12:55:40.210Z",
+ "updated": "2026-12-17T19:42:27.490Z",
  "items": [
+  {
+   "title": "Sicurezza urbana. Dal Ministero dell’Interno quasi 66 mila euro",
+   "link": "https://www.comune.marsala.tp.it/it/news/sicurezza-urbana-dal-ministero-dellinterno-quasi-66-mila-euro",
+   "date": "2026-12-17T14:25:15Z",
+   "summary": "Sicurezza urbana a Marsala. Dal Ministero dell'Interno quasi 66 mila euro per potenziare controlli e videosorveglianza. Protocollo d'Intesa con la Pre...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/polizia-municipale-marsala.jpeg",
+   "transport": false
+  },
   {
    "title": "Consiglio comunale Marsala. Approvati due atti",
    "link": "https://www.comune.marsala.tp.it/it/news/consiglio-comunale-marsala-approvati-due-atti",
@@ -311,14 +319,6 @@
    "date": "2026-11-19T11:35:06Z",
    "summary": "",
    "img": "",
-   "transport": false
-  },
-  {
-   "title": "Avviso per Volontariato in Convenzione",
-   "link": "https://www.comune.marsala.tp.it/it/news/avviso-per-volontariato-in-convenzione",
-   "date": "2026-11-18T07:28:50Z",
-   "summary": "Individuazione Organizzazioni di Volontariato e Associazioni di Promozione sociale per Convenzione con il Comune di Marsala. Pubblicato l'Avviso Il Co...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/veduta-parco-archeologico-capo-boeo-museo-anselmi.jpg",
    "transport": false
   }
  ]
