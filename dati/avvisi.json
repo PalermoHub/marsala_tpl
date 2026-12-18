@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-18T09:28:50.309Z",
+ "updated": "2026-12-18T17:41:05.806Z",
  "items": [
+  {
+   "title": "Cimitero di Marsala. Lunedì 21 e lunedì 28 apertura pomeridiana.",
+   "link": "https://www.comune.marsala.tp.it/it/news/cimitero-di-marsala-lunedi-21-e-lunedi-28-apertura-pomeridiana",
+   "date": "2026-12-18T16:07:07Z",
+   "summary": "Chiusura nei pomeriggi delle vigilie di Natale e Capodanno. Il Cimitero comunale di ...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/74-cimitero.jpg",
+   "transport": false
+  },
+  {
+   "title": "Natale a Marsala. Servizio di trasporto pubblico gratuito per raggiungere i presepi vivent",
+   "link": "https://www.comune.marsala.tp.it/it/news/natale-a-marsala-servizio-di-trasporto-pubblico-gratuito-per-raggiungere-i-presepi-vivent",
+   "date": "2026-12-18T15:55:27Z",
+   "summary": "i realizzati nelle contrade. Bus navetta dallo Stadio per il...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/autostazione-bus-marsala.jpg",
+   "transport": true
+  },
   {
    "title": "Consiglio comunale del 17 dicembre",
    "link": "https://www.comune.marsala.tp.it/it/news/consiglio-comunale-del-17-dicembre",
@@ -301,22 +317,6 @@
    "title": "Contributo Economico “UNA Tantum” per Il sostegno del Ruolo di cura e di assistenza dei Caregiver",
    "link": "https://www.comune.marsala.tp.it/it/news/contributo-economico-una-tantum-per-il-sostegno-del-ruolo-di-cura-e-di-assistenza-dei-caregiver",
    "date": "2026-11-24T07:15:05Z",
-   "summary": "",
-   "img": "",
-   "transport": false
-  },
-  {
-   "title": "Avviso Pubblico per la presentazione di Manifestazioni di Interesse",
-   "link": "https://www.comune.marsala.tp.it/it/news/avviso-pubblico-per-la-presentazione-di-manifestazioni-di-interesse",
-   "date": "2026-11-23T12:48:38Z",
-   "summary": "",
-   "img": "",
-   "transport": false
-  },
-  {
-   "title": "Allerta meteo: Villa Cavallotti chiusa lunedì 23 novembre 2026",
-   "link": "https://www.comune.marsala.tp.it/it/news/allerta-meteo-villa-cavallotti-chiusa-lunedi-23-novembre-2026",
-   "date": "2026-11-23T06:28:35Z",
    "summary": "",
    "img": "",
    "transport": false
