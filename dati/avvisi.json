@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-20T21:31:26.399Z",
+ "updated": "2026-12-21T15:02:59.366Z",
  "items": [
+  {
+   "title": "Riapertura termini per il servizio di collaborazione con associazioni di protezione civile",
+   "link": "https://www.comune.marsala.tp.it/it/news/riapertura-termini-per-il-servizio-di-collaborazione-con-associazioni-di-protezione-civile",
+   "date": "2026-12-21T08:50:36Z",
+   "summary": "",
+   "img": "",
+   "transport": false
+  },
   {
    "title": "Cimitero di Marsala. Lunedì 21 e lunedì 28 apertura pomeridiana.",
    "link": "https://www.comune.marsala.tp.it/it/news/cimitero-di-marsala-lunedi-21-e-lunedi-28-apertura-pomeridiana",
@@ -311,14 +319,6 @@
    "date": "2026-11-24T09:45:17Z",
    "summary": "Giovedì la presentazione a Marsala Sarà presentato a Marsala giovedì prossimo - 26 novembre - nell'hub tu...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/monumento-ai-mille-jpg.webp",
-   "transport": false
-  },
-  {
-   "title": "Contributo Economico “UNA Tantum” per Il sostegno del Ruolo di cura e di assistenza dei Caregiver",
-   "link": "https://www.comune.marsala.tp.it/it/news/contributo-economico-una-tantum-per-il-sostegno-del-ruolo-di-cura-e-di-assistenza-dei-caregiver",
-   "date": "2026-11-24T07:15:05Z",
-   "summary": "",
-   "img": "",
    "transport": false
   }
  ]
