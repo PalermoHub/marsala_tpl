@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-21T15:02:59.366Z",
+ "updated": "2026-12-22T16:42:25.769Z",
  "items": [
+  {
+   "title": "Stadio Municipale. Dalla Regione quasi 600 mila euro",
+   "link": "https://www.comune.marsala.tp.it/it/news/stadio-municipale-dalla-regione-quasi-600-mila-euro",
+   "date": "2026-12-22T14:17:57Z",
+   "summary": "per il nuovo manto in erba sintetica. La sindaca Patti: “Un'ottima notizia che si inserisce...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/stadio-municipale-marsala-2.jpeg",
+   "transport": false
+  },
+  {
+   "title": "Via Roma. Si regolamenta il transito",
+   "link": "https://www.comune.marsala.tp.it/it/news/via-roma-si-regolamenta-il-transito",
+   "date": "2026-12-22T09:36:21Z",
+   "summary": "Via Roma. La Polizia Municipale di Marsala regolamenta il transito veicolare nelle giornate del 23 e 24 dicembre La Polizia Municipale di Marsala rego...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/via-roma-marsala.jpg",
+   "transport": false
+  },
+  {
+   "title": "Voto fuori sede nel 2027: domanda entro il 31 dicembre",
+   "link": "https://www.comune.marsala.tp.it/it/news/voto-fuori-sede-nel-2027-domanda-entro-il-31-dicembre",
+   "date": "2026-12-22T09:08:23Z",
+   "summary": "Molti marsalesi che studiano o lavorano fuori sono tornati a casa per le feste. Dal 2027 potranno votare nella città dove vivono, senza rientrare, se ...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/argomenti/elezioni.jpg",
+   "transport": false
+  },
+  {
+   "title": "Fino al prossimo 11 gennaio, misure a tutela sicurezza pubblica",
+   "link": "https://www.comune.marsala.tp.it/it/news/fino-al-prossimo-11-gennaio-misure-a-tutela-sicurezza-pubblica",
+   "date": "2026-12-22T08:22:07Z",
+   "summary": "Festività natalizie a Marsala. Fino al prossimo 11 gennaio, misure temporanee per la tutela di sicurezza pubblica e vivibilità urbana. Da oggi e fino...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/natale-a-marsalaf.jpeg",
+   "transport": false
+  },
   {
    "title": "Riapertura termini per il servizio di collaborazione con associazioni di protezione civile",
    "link": "https://www.comune.marsala.tp.it/it/news/riapertura-termini-per-il-servizio-di-collaborazione-con-associazioni-di-protezione-civile",
@@ -287,38 +319,6 @@
    "date": "2026-11-26T17:05:47Z",
    "summary": "a Marsala. La sindaca Patti: “Nessun avviso dalla Capitaneria sugli effetti conseguenti all'attività in mare” ...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/sindaca-patti.jpeg",
-   "transport": false
-  },
-  {
-   "title": "“Marsala d'Autunno 2026”",
-   "link": "https://www.comune.marsala.tp.it/it/news/marsala-d-autunno-2026",
-   "date": "2026-11-25T08:37:53Z",
-   "summary": "Pubblicato l'avviso per le Imprese del settore agroalimentare e filiere connesse. Domande entro il 2 dicembre Il...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/museo-del-vino-marsala.jpg",
-   "transport": false
-  },
-  {
-   "title": "“Giornata internazionale delle Persone con disabilità”",
-   "link": "https://www.comune.marsala.tp.it/it/news/giornata-internazionale-delle-persone-con-disabilita",
-   "date": "2026-11-24T17:43:21Z",
-   "summary": "L'Amministrazione comunale di Marsala promuove l'iniziativa \"La Città è di tutti, ...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/3-disabilita.jpeg",
-   "transport": false
-  },
-  {
-   "title": "3 milioni e mezzo di euro per la De Gasperi",
-   "link": "https://www.comune.marsala.tp.it/it/news/3-milioni-e-mezzo-di-euro-per-la-de-gasperi",
-   "date": "2026-11-24T16:50:32Z",
-   "summary": "3 milioni e mezzo di euro dal Ministero dell'Istruzione per ripristinare la scuola Alcide De Gasperi di Marsala. La sindaca Patti: “Attendiamo a...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/scuola.jpeg",
-   "transport": false
-  },
-  {
-   "title": "Gran Tour della Biodiversità in West Sicily",
-   "link": "https://www.comune.marsala.tp.it/it/news/gran-tour-della-biodiversita-in-west-sicily",
-   "date": "2026-11-24T09:45:17Z",
-   "summary": "Giovedì la presentazione a Marsala Sarà presentato a Marsala giovedì prossimo - 26 novembre - nell'hub tu...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/monumento-ai-mille-jpg.webp",
    "transport": false
   }
  ]
