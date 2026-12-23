@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T16:42:25.769Z",
+ "updated": "2026-12-23T13:39:33.386Z",
  "items": [
+  {
+   "title": "Dalla Regione quasi 2 milioni e mezzo di euro al Comune",
+   "link": "https://www.comune.marsala.tp.it/it/news/dalla-regione-quasi-2-milioni-e-mezzo-di-euro-al-comune",
+   "date": "2026-12-23T09:33:37Z",
+   "summary": "Dalla Regione Siciliana quasi 2 milioni e mezzo di euro al Comune di Marsala per opere e servizi Riqualificazione urbana di Via Roma (1 milione e 300 ...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/collage-jpg2.jpg",
+   "transport": false
+  },
   {
    "title": "Stadio Municipale. Dalla Regione quasi 600 mila euro",
    "link": "https://www.comune.marsala.tp.it/it/news/stadio-municipale-dalla-regione-quasi-600-mila-euro",
@@ -311,14 +319,6 @@
    "date": "2026-11-27T08:28:50Z",
    "summary": "Iniziative commerciali per il “black friday” a Marsala. Sabato e domenica via Roma chiusa al transito veicolare. Modifiche alla viabilità ...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/via-roma-jpg-foto.jpg",
-   "transport": false
-  },
-  {
-   "title": "Brillamento ordigno bellico",
-   "link": "https://www.comune.marsala.tp.it/it/news/brillamento-ordigno-bellico",
-   "date": "2026-11-26T17:05:47Z",
-   "summary": "a Marsala. La sindaca Patti: “Nessun avviso dalla Capitaneria sugli effetti conseguenti all'attività in mare” ...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/sindaca-patti.jpeg",
    "transport": false
   }
  ]
