@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T13:39:33.386Z",
+ "updated": "2026-12-24T10:13:39.854Z",
  "items": [
+  {
+   "title": "Avviso di sorteggio pubblico per il controllo a campione delle Pratiche Edilizie",
+   "link": "https://www.comune.marsala.tp.it/it/news/avviso-di-sorteggio-pubblico-per-il-controllo-a-campione-delle-pratiche-edilizie-6491969",
+   "date": "2026-12-24T07:51:41Z",
+   "summary": "",
+   "img": "",
+   "transport": false
+  },
   {
    "title": "Dalla Regione quasi 2 milioni e mezzo di euro al Comune",
    "link": "https://www.comune.marsala.tp.it/it/news/dalla-regione-quasi-2-milioni-e-mezzo-di-euro-al-comune",
@@ -311,14 +319,6 @@
    "date": "2026-11-28T10:50:06Z",
    "summary": "Un importante riconoscimento nazionale per la Città di Marsala, premiata a Verona - nell'ambito d...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/premio-verona.jpeg",
-   "transport": false
-  },
-  {
-   "title": "Sabato e domenica via Roma chiusa al transito veicolare",
-   "link": "https://www.comune.marsala.tp.it/it/news/sabato-e-domenica-via-roma-chiusa-al-transito-veicolare",
-   "date": "2026-11-27T08:28:50Z",
-   "summary": "Iniziative commerciali per il “black friday” a Marsala. Sabato e domenica via Roma chiusa al transito veicolare. Modifiche alla viabilità ...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/via-roma-jpg-foto.jpg",
    "transport": false
   }
  ]
