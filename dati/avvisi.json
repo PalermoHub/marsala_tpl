@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T10:13:39.854Z",
+ "updated": "2026-12-24T18:42:13.195Z",
  "items": [
+  {
+   "title": "Gli auguri della sindaca Andreana Patti alla Città di Marsala",
+   "link": "https://www.comune.marsala.tp.it/it/news/gli-auguri-di-natale-della-sindaca-andreana-patti",
+   "date": "2026-12-24T15:27:30Z",
+   "summary": "“Ci sono Natali in cui gli auguri da soli non bastano. Prima bisogna dirsi grazie. E questo è uno di quei Natali”. È l'incipit del discor...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/copertina-auguri-sindaca-2026.jpg",
+   "transport": false
+  },
+  {
+   "title": "Orari visite al Cimitero",
+   "link": "https://www.comune.marsala.tp.it/it/news/orari-visite-al-cimitero",
+   "date": "2026-12-24T12:08:02Z",
+   "summary": "Il servizio cimiteriale di Marsala informa la cittadinanza che nelle giornate del 25 dicembre (Natale) e 1° gennaio (Capodanno) il Cimitero rester...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/cimitero.jpg",
+   "transport": false
+  },
+  {
+   "title": "PUDM Marsala. Online i documenti",
+   "link": "https://www.comune.marsala.tp.it/it/news/pudm-marsala-online-i-documenti",
+   "date": "2026-12-24T12:04:03Z",
+   "summary": "Piano Utilizzo Demanio Marittimo (PUDM) di Marsala. Online i documenti valutati positivamente dalla Regione La documentazione relativa al Piano di Uti...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/veduta-parco-archeologico-capo-boeo-museo-anselmi.jpg",
+   "transport": false
+  },
   {
    "title": "Avviso di sorteggio pubblico per il controllo a campione delle Pratiche Edilizie",
    "link": "https://www.comune.marsala.tp.it/it/news/avviso-di-sorteggio-pubblico-per-il-controllo-a-campione-delle-pratiche-edilizie-6491969",
@@ -295,30 +319,6 @@
    "date": "2026-12-02T11:40:54Z",
    "summary": "",
    "img": "",
-   "transport": false
-  },
-  {
-   "title": "Indagine preliminare per affidamento servizio di manutenzione meccanica e dell’impiantistica del Comune - Anno 2027",
-   "link": "https://www.comune.marsala.tp.it/it/news/indagine-preliminare-per-affidamento-servizio-di-manutenzione-meccanica-e-dellimpiantistica-del-comune-anno-2027",
-   "date": "2026-12-02T09:49:57Z",
-   "summary": "",
-   "img": "",
-   "transport": false
-  },
-  {
-   "title": "Servizi SUE e SUAP. Prenotazioni online",
-   "link": "https://www.comune.marsala.tp.it/it/news/servizi-sue-e-suap-prenotazioni-online",
-   "date": "2026-12-01T16:19:52Z",
-   "summary": "SUE e SUAP del Comune di Marsala. Prenotazione online per accedere ai servizi. Ordini tecnici professionali precedentemente informati Il settore Servi...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/uffici-tecnici-ex-tribubale-marsala.jpeg",
-   "transport": false
-  },
-  {
-   "title": "Marsala premiata al Cresco Award - Città Sostenibili",
-   "link": "https://www.comune.marsala.tp.it/it/news/marsala-premiata-al-cresco-award-citta-sostenibili",
-   "date": "2026-11-28T10:50:06Z",
-   "summary": "Un importante riconoscimento nazionale per la Città di Marsala, premiata a Verona - nell'ambito d...",
-   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/premio-verona.jpeg",
    "transport": false
   }
  ]
