@@ -1,8 +1,24 @@
 {
- "updated": "2026-12-29T17:12:20.709Z",
+ "updated": "2026-12-30T14:16:03.539Z",
  "items": [
   {
-   "title": "Verbali di sorteggio del 29/12/2026",
+   "title": "Modifiche alla circolazione veicolare notte Capodanno",
+   "link": "https://www.comune.marsala.tp.it/it/news/modifiche-alla-circolazione-veicolare-notte-capodanno",
+   "date": "2026-12-30T12:36:42Z",
+   "summary": "La Polizia Municipale ha disposto temporanee modifiche alla circolazione veicolare in occasione del concerto di Capodanno - con Mario Venuti, I Musica...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/0d5cdb7b-7c97-4c10-b542-e8a4ac2f6503.jpg",
+   "transport": true
+  },
+  {
+   "title": "Polizia Municipale. Provvedimenti a seguito attività di controllo",
+   "link": "https://www.comune.marsala.tp.it/it/news/polizia-municipale-provvedimenti-a-seguito-attivita-di-controllo",
+   "date": "2026-12-30T12:31:41Z",
+   "summary": "Polizia Municipale. Provvedimenti a seguito delle attività di controllo ambientale e tutela della quiete pubblica Nell'ambito dell'attività di contro...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/comando-polizia-municipale-vigili-urbani.jpg",
+   "transport": false
+  },
+  {
+   "title": "Verbali di sorteggio del 29 dicembre 2026",
    "link": "https://www.comune.marsala.tp.it/it/news/verbali-di-sorteggio-del-29-12-2026",
    "date": "2026-12-29T15:13:37Z",
    "summary": "",
@@ -301,22 +317,6 @@
    "title": "Indagine preliminare esplorativa per l'affidamento diretto per fornitura di ricambi meccanici, elettrici, di carrozzeria originali",
    "link": "https://www.comune.marsala.tp.it/it/news/indagine-preliminare-esplorativa-per-l-affidamento-diretto-per-fornitura-di-ricambi-meccanici-elettrici-di-carrozzeria-originali",
    "date": "2026-12-04T09:46:34Z",
-   "summary": "",
-   "img": "",
-   "transport": false
-  },
-  {
-   "title": "Ricevimento istanza di autorizzazione all’installazione di quattro infrastrutture di ricarica di veicoli elettrici (ex art.57, comma 8, D. lgs 16/072020, n.76)",
-   "link": "https://www.comune.marsala.tp.it/it/news/ricevimento-istanza-di-autorizzazione-allinstallazione-di-quattro-infrastrutture-di-ricarica-di-veicoli-elettrici-ex-art-57-comma-8-d-lgs-16-072020-n-76",
-   "date": "2026-12-04T06:49:17Z",
-   "summary": "",
-   "img": "",
-   "transport": false
-  },
-  {
-   "title": "Anticipo del Rientro Pomeridiano del 24 Dicembre a Lunedi' 21 Dicembre e del 31 Dicembre a Lunedì 28 Dicembre",
-   "link": "https://www.comune.marsala.tp.it/it/news/anticipo-del-rientro-pomeridiano-del-24-dicembre-a-lunedi-21-dicembre-2026-e-del-31-dicembre-a-lunedi-28-dicembre-2026",
-   "date": "2026-12-03T14:27:31Z",
    "summary": "",
    "img": "",
    "transport": false
