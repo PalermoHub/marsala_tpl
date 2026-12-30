@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-30T14:16:03.539Z",
+ "updated": "2026-12-30T21:18:21.664Z",
  "items": [
+  {
+   "title": "Bilancio partecipativo 2026: proposte dal 30 dicembre al 25 gennaio",
+   "link": "https://www.comune.marsala.tp.it/it/news/bilancio-partecipativo-2026-proposte-dal-30-dicembre-al-25-gennaio",
+   "date": "2026-12-30T17:29:17Z",
+   "summary": "Dal 30 dicembre 2026 alle ore 14:00 del 25 gennaio 2027 si possono presentare le proposte per il bilancio partecipativo 2026. Le risorse sono 25.000 e...",
+   "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/comune/bilancio-partecipativo-immagine-senza-testo.jpg",
+   "transport": false
+  },
   {
    "title": "Modifiche alla circolazione veicolare notte Capodanno",
    "link": "https://www.comune.marsala.tp.it/it/news/modifiche-alla-circolazione-veicolare-notte-capodanno",
@@ -311,14 +319,6 @@
    "date": "2026-12-04T17:04:23Z",
    "summary": "Conferito l'Encomio Solenne a Piero Giuseppe Patti nella “Giornata Internazionale dei diritti delle persone con disabilità” Nella Sala del...",
    "img": "https://marsala-api.cloud.municipiumapp.it/s3/640x480/s3/3885/media/1-conferimento-encomio-patti-marsala-5.jpeg",
-   "transport": false
-  },
-  {
-   "title": "Indagine preliminare esplorativa per l'affidamento diretto per fornitura di ricambi meccanici, elettrici, di carrozzeria originali",
-   "link": "https://www.comune.marsala.tp.it/it/news/indagine-preliminare-esplorativa-per-l-affidamento-diretto-per-fornitura-di-ricambi-meccanici-elettrici-di-carrozzeria-originali",
-   "date": "2026-12-04T09:46:34Z",
-   "summary": "",
-   "img": "",
    "transport": false
   }
  ]
